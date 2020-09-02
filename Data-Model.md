@@ -1,4 +1,4 @@
-### Candidate:
+Candidate:
 {
     name: Shahid Kapoor,
     email: shahid@yahoo.com,
@@ -29,8 +29,7 @@
 
 
 
-
-### Recruiter Data Model:
+Recruiter Data Model:
 
 {
     name: Rajeev Sharma,
