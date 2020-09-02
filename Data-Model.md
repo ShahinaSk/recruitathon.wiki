@@ -1,36 +1,30 @@
-Candidate Data Model:
+### Candidate:
 {
-  name: Shahid Kapoor,
-  email: shahid@yahoo.com,
-  password: ******,
-  mobile: 9999999999,
-  current city: Mumbai, Maharashtra,
-  resume: ,
-  highestQualification: Bachelors,
-  course: ,
-  specialization: ,
-  university: ,
-  courseType: ,
-  passingYear ,
-  allQualifications: {
-  }
-  skills: [],
-  workExperiences: [
-      Experience: {
-          currentDesignation: ,
-          currentCompany: ,
-          from: ,
-          to: ,
-          description: ,
-     },
-     Experience: {}
- ]
+    name: Shahid Kapoor,
+    email: shahid@yahoo.com,
+    password: ******,
+    mobile: 9999999999,
+    current city: Mumbai, Maharashtra,
+    resume: ,
+    highestQualification: Bachelors,
+    course: ,
+    specialization: ,
+    university: ,
+    courseType: ,
+    passingYear ,
+    allQualifications: {
+    }
+    skills: [],
+    workExperiences: [
+        {
+            currentDesignation: ,
+            currentCompany: ,
+            from: ,
+            to: ,
+            description: ,
+        }
+    ]
 }
-
-
-
-
-
 
 
 
