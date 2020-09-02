@@ -1,8 +1,8 @@
 Candidate {
 name: Shahid Kapoor,
 email: shahid@yahoo.com,
-password: abcd.11,
-mobile: 99999 99999,
+password: ******,
+mobile: 9999999999,
 current city: Mumbai, Maharashtra,
 resume: ,
 highestQualification: Bachelors,
